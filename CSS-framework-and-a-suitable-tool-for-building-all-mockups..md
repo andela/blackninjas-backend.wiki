@@ -1,5 +1,5 @@
 ## Why a CSS framework?
-Working on a project like Barefoot Nomad in a team of different software developers can be hard to design a consistent user interface(UI). Consistent UI means the whole application use the same size, fonts, colors, and animation. To share this information in a team can be very hard to manage. They are many CSS frameworks out there and Bootstrap is one of the most popular.
+Working on a project like Barefoot Nomad in a team of different software developers can be hard to design a consistent user interface(UI). Consistent UI means the whole application use the same size, fonts, colors, and animation. To share this information in a team can be very hard to manage. They are many CSS frameworks out there and **[Bootstrap](https://getbootstrap.com/)** is one of the most popular.
 
 ### Advantages
 * Fewer Cross-browser bugs
@@ -10,14 +10,14 @@ Working on a project like Barefoot Nomad in a team of different software develop
 
 ### Disadvantages
 * It may take some time for beginners to learn and use.
-* There will be requirement of lots of style overrides or Wrewriting files that can thus lead to a lot of time spent on designing and coding if the design tends to deviate from the customary design used in Bootstrap.
-* We would have to go the extra mile while creating a design.
+* There will be a requirement of lots of style overrides or rewriting files that can thus lead to a lot of time spent on designing and coding if the design tends to deviate from the customary design used in Bootstrap.
+* We would have to go the extra mile while creating a custom design.
 * JavaScript is tied to jQuery and is one of the commonest library which thus leaves most of the plugins unused.
 
 With these disadvantages plus we need to how to build a fully customized design which is very hard to achieve using this kind of CSS framework.
 
 ## Solution to this problem
-In this research is conducted, I found out that the most reason why we need a CSS framework is to manage and have a reusable style across the whole application. This can be achieved through the use of CSS preprocessors. they are special CSS files that contain variables, functions, mixins and other functionalities which are not possible with basic style sheets. They offer an easy solution which enables scalability with efficiency. Now let us look at various advantages of using CSS Preprocessors.
+This can be achieved through the use of CSS preprocessors. As we will be using **[Sass](https://sass-lang.com/)** we can easily create our own custom design with the use of Sass features like variables, functions, mixins and other functionalities which are not possible with basic style sheets. They offer an easy solution which enables scalability with efficiency. Now let us look at various advantages of using CSS Preprocessors.
 
 * Ability to add variables, mixins, functions
 * Join Multiple Files
@@ -27,4 +27,5 @@ In this research is conducted, I found out that the most reason why we need a CS
 The best CSS Preprocessor I found is called **[Sass](https://sass-lang.com/)**. It is completely compatible with all versions of CSS. With this at the end of this project, we will have a good understanding of designing with CSS.
 
 ## Tool for building all mockups
-1. **[Figma](https://www.figma.com/)** helps teams create, test, and ship better designs from start to finish. It is a web-based design tool with real-time collaboration. It works in web browsers, and there are also native apps that let you work offline.
+**[Figma](https://www.figma.com/)** helps teams create, test, and ship better designs from start to finish. It is a web-based design tool with real-time collaboration. It works in web browsers, and there are also native apps that let you work offline.
+I have created a figma file that we will be using. You can access it [here](https://www.figma.com/file/dGQ7czHQuoQ73PzppBQ93s/Pulse?node-id=15%3A4).
