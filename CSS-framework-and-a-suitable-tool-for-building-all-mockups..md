@@ -27,5 +27,4 @@ This can be achieved through the use of CSS preprocessors. As we will be using *
 The best CSS Preprocessor I found is called **[Sass](https://sass-lang.com/)**. It is completely compatible with all versions of CSS. With this at the end of this project, we will have a good understanding of designing with CSS.
 
 ## Tool for building all mockups
-**[Figma](https://www.figma.com/)** helps teams create, test, and ship better designs from start to finish. It is a web-based design tool with real-time collaboration. It works in web browsers, and there are also native apps that let you work offline.
-I have created a figma file that we will be using. You can access it [here](https://www.figma.com/file/dGQ7czHQuoQ73PzppBQ93s/Pulse?node-id=15%3A4).
+**[Figma](https://www.figma.com/)** helps teams create, test, and ship better designs from start to finish. It is a web-based design tool with real-time collaboration. It works in web browsers, and there are also native apps that let you work offline. I have created a figma file that we will be using and it can accessed via [this link](https://www.figma.com/file/dGQ7czHQuoQ73PzppBQ93s/Pulse?node-id=15%3A4).
