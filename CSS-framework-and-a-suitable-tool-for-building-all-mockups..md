@@ -17,7 +17,7 @@ Working on a project like Barefoot Nomad in a team of different software develop
 With these disadvantages plus we need to how to build a fully customized design which is very hard to achieve using this kind of CSS framework.
 
 ## Solution to this problem
-This can be achieved through the use of CSS preprocessors. As we will be using **[Sass](https://sass-lang.com/)** we can easily create our own custom design with the use of Sass features like variables, functions, mixins and other functionalities which are not possible with basic style sheets. They offer an easy solution which enables scalability with efficiency. Now let us look at various advantages of using CSS Preprocessors.
+This can be achieved through the use of CSS preprocessors. As we will be using **[Sass](https://sass-lang.com/)** and **[MATERIAL-UI](https://material-ui.com/)**. With those tools we can easily create our own custom design with the use of Sass features like variables, functions, mixins and other functionalities which are not possible with basic style sheets. They offer an easy solution which enables scalability with efficiency. Now let us look at various advantages of using CSS Preprocessors.
 
 * Ability to add variables, mixins, functions
 * Join Multiple Files
